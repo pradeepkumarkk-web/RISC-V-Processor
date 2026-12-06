@@ -1,0 +1,23 @@
+# GHDL generated files
+work-obj*.cf
+*.o
+*.ghw
+
+# Icarus Verilog generated files
+*_sim
+*.out
+*.vvp
+
+# Simulation waveform files
+*.vcd
+*.vdc
+*.fst
+
+# Editor configuration
+.vscode/
+
+# Temporary files
+*.log
+*.tmp
+*.exe
+*~
