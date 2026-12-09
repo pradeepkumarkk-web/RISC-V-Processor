@@ -4,30 +4,31 @@
 
 An ongoing personal project focused on designing and functionally verifying a 32-bit RISC-V processor from scratch.
 
-The project explores digital logic design, RTL development, computer architecture and hardware verification using VHDL and Verilog.
+The project follows a bottom-up approach, starting with fundamental digital logic circuits and progressing towards a single-cycle RV32I processor and a five-stage pipelined architecture.
 
 ## Project Objectives
 
-- Develop reusable RTL modules.
+- Develop modular, reusable and parameterized RTL designs.
 - Understand processor architecture and datapath design.
-- Implement an RV32I processor.
-- Develop testbenches for functional verification.
+- Implement a 32-bit RV32I processor.
+- Develop dedicated testbenches for functional verification.
 - Explore pipelining, hazard detection and data forwarding.
+- Perform synthesis and performance analysis.
 
 ## Tools and Technologies
 
-- VHDL
-- Verilog
-- GHDL
-- Icarus Verilog
-- GTKWave
-- Visual Studio Code
-- Linux / WSL
-- Git and GitHub
+| Category | Tools |
+|---|---|
+| Hardware Description Languages | VHDL, Verilog |
+| Simulation | GHDL, Icarus Verilog |
+| Waveform Analysis | GTKWave |
+| Development Environment | Visual Studio Code |
+| Operating System | Linux / WSL |
+| Version Control | Git and GitHub |
 
 ## Implementation Progress
 
-### Phase 1 — Combinational Circuits (VHDL)
+### Phase 1 — Combinational Circuits (Completed)
 
 - [x] AND Gate
 - [x] 2:1 Multiplexer
@@ -36,15 +37,17 @@ The project explores digital logic design, RTL development, computer architectur
 - [x] Structural Full Adder
 - [x] 4-bit Ripple Carry Adder
 
-### Phase 2 — Sequential Circuits (VHDL)
+### Phase 2 — Sequential Circuits (Completed)
 
-- [ ] SR Latch
-- [ ] D Latch
-- [ ] D Flip-Flop
-- [ ] 4-bit Register
-- [ ] Register with Enable and Reset
+- [x] SR Latch
+- [x] Structural D Latch
+- [x] Structural D Flip-Flop (Master-Slave)
+- [x] Behavioral D Flip-Flop
+- [x] 4-bit Register
+- [x] 4-bit Register with Enable and Synchronous Reset
+- [x] Parameterized Control Register (32-bit configuration verified)
 
-### Future Milestones
+### Phase 3 — Processor Building Blocks (Upcoming)
 
 - [ ] 32-bit Arithmetic Logic Unit (ALU)
 - [ ] Register File
@@ -52,18 +55,58 @@ The project explores digital logic design, RTL development, computer architectur
 - [ ] Instruction Decoder
 - [ ] Control Unit
 - [ ] Instruction and Data Memory
+
+### Phase 4 — Processor Integration (Planned)
+
 - [ ] Single-cycle RV32I Processor
 - [ ] Five-stage Pipelined Processor
-- [ ] Hazard Detection and Data Forwarding
-- [ ] Synthesis and Performance Analysis
+- [ ] Hazard Detection Unit
+- [ ] Data Forwarding Unit
+- [ ] Processor-level Functional Verification
+
+### Phase 5 — Synthesis and Performance Analysis (Planned)
+
+- [ ] RTL Synthesis
+- [ ] Timing Analysis
+- [ ] Resource Utilization Analysis
+- [ ] Performance Evaluation
+
+## Technical Highlights
+
+- Structural, behavioral and dataflow modeling in VHDL.
+- Hierarchical RTL design and component reuse.
+- Parameterized hardware design using VHDL generics.
+- Clock-driven sequential logic.
+- Register enable and synchronous reset implementation.
+- Functional simulation and waveform-based verification.
+- Feature-wise version control using Git.
 
 ## Verification
 
-The VHDL modules are developed with dedicated testbenches and verified through functional simulation using GHDL and waveform analysis using GTKWave.
+Each completed VHDL module includes a dedicated testbench.
+
+Functional simulation is performed using GHDL, with waveform analysis using GTKWave.
+
+The parameterized control register has been verified in its 32-bit configuration for:
+
+- Rising-edge triggered data storage.
+- Enable-controlled data retention.
+- Synchronous reset operation.
+- Reset priority over enable.
+- Most significant and least significant bit storage.
+- Complementary output generation.
 
 ## Project Status
 
-Under active development. VHDL is the primary implementation language, with Verilog implementations planned for inclusion after review.
+**Milestone 01: Digital Logic Fundamentals — Completed**
+
+- Combinational circuits: 6/6 completed.
+- Sequential circuits: 7/7 completed.
+- Total completed RTL modules: 13.
+
+**Next Milestone:** 32-bit Arithmetic Logic Unit (ALU).
+
+The project is under active development. VHDL is the primary implementation language, with Verilog implementations planned for inclusion after review.
 
 ## Author
 
